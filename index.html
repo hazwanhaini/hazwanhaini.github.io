@@ -17,12 +17,12 @@
 {"@context":"https://schema.org","@type":"Person","name":"Hazwan Haini","honorificPrefix":"Dr","jobTitle":"Head, Economics and Finance Unit","worksFor":{"@type":"Organization","name":"Centre for Strategic and Policy Studies (CSPS)","address":"Brunei Darussalam"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Loughborough University"},"knowsAbout":["Applied economics","Energy transition","Small states","International trade","ASEAN","Public finance","Entrepreneurship"],"email":"mailto:hazwan.haini@gmail.com","image":"photo.jpg","sameAs":["https://scholar.google.com/citations?user=-IEMizAAAAAJ","https://orcid.org/0000-0002-0007-7409","https://ideas.repec.org/f/pha1385.html","https://www.scopus.com/authid/detail.uri?authorId=57207985403"]}
 </script>
 <style>
-/* VOICE: a scholar's calling card, calm and precise; the colour does the talking once.
-   IDEA: the hero borrows the Brunei flag, a yellow field crossed by white and black diagonals from the hoist.
-   PICTURE: portrait set on the diagonal stripes; below, a quiet reading page.
-   COLOUR and TYPE: flag yellow, ink, white; Literata for headings, Public Sans for text.
+/* VOICE: a scholar's calling card, calm and institutional.
+   IDEA: the CSPS letterhead: the logo's blue block, its grey sub-line and the thin divider between mark and name.
+   PICTURE: portrait and name on a full-bleed CSPS-blue band, split by a fine vertical rule.
+   COLOUR and TYPE: CSPS blue #11528c, logo grey #737373, white; Literata headings, Public Sans text.
    LAYOUT: one 1120px column, full-bleed hero band, sections divided by thin rules. */
-:root{color-scheme:light dark;--sun:#f5d33d;--bg:light-dark(#ffffff,#13130f);--ink:light-dark(#1c1b17,#ecebe4);--muted:light-dark(#5b584e,#aaa697);--rule:light-dark(#e4e1d6,#2d2c25);--link:light-dark(#7a6100,#f5d33d);--soft:light-dark(#f7f6f1,#1b1a15)}
+:root{color-scheme:light dark;--blue:#11528c;--bg:light-dark(#ffffff,#0e141b);--ink:light-dark(#18202a,#e8edf2);--muted:light-dark(#5f6670,#a3adb8);--rule:light-dark(#dfe4ea,#25303c);--link:light-dark(#11528c,#8dbbe6);--soft:light-dark(#f2f5f8,#141c25)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
@@ -57,39 +57,32 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 </header>
 
 <style>
-.hero{position:relative;background:var(--sun);color:#1c1b17;overflow:hidden}
-.flag{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none}.fm{display:none}
-.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center;padding-top:clamp(40px,6vw,80px);padding-bottom:clamp(40px,6vw,80px)}
-.portrait{justify-self:center;width:min(100%,300px);aspect-ratio:331/496;object-fit:cover;border-radius:4px;box-shadow:0 18px 40px -18px rgba(0,0,0,.55);background:#e9e4d6}
+.hero{background:var(--blue);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:auto 1px minmax(0,1fr);gap:clamp(28px,4.5vw,64px);align-items:center;padding-top:clamp(40px,6vw,80px);padding-bottom:clamp(40px,6vw,80px)}
+.portrait{width:clamp(200px,22vw,270px);aspect-ratio:331/496;object-fit:cover;border-radius:3px;box-shadow:0 20px 40px -20px rgba(0,0,0,.6);background:#2b5f8f}
+.divider{align-self:stretch;background:rgba(255,255,255,.35)}
 .hero h1{font-size:clamp(44px,6.4vw,76px);line-height:1.02;letter-spacing:-.01em}
-.role{font-size:clamp(18px,1.8vw,21px);margin:18px 0 0;max-width:34em;line-height:1.45}
-.lede{margin:14px 0 0;max-width:36em;color:#3a372d}
+.org{margin:12px 0 0;font-size:13px;letter-spacing:.32em;text-transform:uppercase;color:#c9d4df}
+.role{font-size:clamp(18px,1.8vw,21px);margin:20px 0 0;max-width:34em;line-height:1.45}
+.lede{margin:14px 0 0;max-width:36em;color:#d6e0ea}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:3px;font-weight:600;font-size:16px;text-decoration:none;border:2px solid #1c1b17}
-.btn.solid{background:#1c1b17;color:var(--sun)}
-.btn.line{color:#1c1b17}
-.btn:hover{text-decoration:none;filter:brightness(1.1)}
-.btn:focus-visible{outline-color:#1c1b17}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:3px;font-weight:600;font-size:16px;text-decoration:none;border:2px solid #fff}
+.btn.solid{background:#fff;color:var(--blue)}
+.btn.line{color:#fff}
+.btn:hover{text-decoration:none;filter:brightness(1.08)}
 .ids{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:22px;font-size:15px}
-.ids a{color:#1c1b17}
-.ids a:focus-visible{outline-color:#1c1b17}
+.ids a{color:#fff}
+.hero a:focus-visible{outline-color:#fff}
 @media(max-width:700px){
-  .hero .wrap{grid-template-columns:1fr;gap:28px}
-  .fd{display:none}.fm{display:block;height:470px}
-  .portrait{width:200px;justify-self:start}
+  .hero .wrap{grid-template-columns:1fr;gap:24px}
+  .divider{display:none}
+  .portrait{width:180px}
 }
 </style>
 <section class="hero" aria-label="Introduction">
-  <svg class="flag fd" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-    <polygon points="0,10 46,100 34,100 0,32" fill="#ffffff"/>
-    <polygon points="0,32 34,100 27,100 0,44" fill="#1c1b17"/>
-  </svg>
-  <svg class="flag fm" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-    <polygon points="0,8 100,62 100,84 0,30" fill="#ffffff"/>
-    <polygon points="0,30 100,84 100,96 0,42" fill="#1c1b17"/>
-  </svg>
   <div class="wrap">
     <img class="portrait" src="photo.jpg" alt="Portrait of Hazwan Haini" width="331" height="496">
+    <div class="divider" aria-hidden="true"></div>
     <div>
       <h1>Hazwan Haini</h1>
       <p class="role">Applied economist and Head of the Economics and Finance Unit at the Centre for Strategic and Policy Studies, Brunei Darussalam.</p>
