@@ -60,7 +60,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
   <div class="wrap">
     <a class="brand" href="#">Hazwan Haini</a>
     <nav class="nav" aria-label="Sections">
-      <a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#policy">Policy work</a><a href="#talks">Talks</a><a href="#contact">Contact</a>
+      <a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#books">Books</a><a href="#policy">Policy work</a><a href="#talks">Talks</a><a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
@@ -301,6 +301,72 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
         <li><b>Haini, H.</b> (forthcoming). Sub-regional trade and economic cooperation between China and ASEAN: The case of BIMP–EAGA and GMS. In The Indispensability of ASEAN–China Relations: Retrospect and Outlook (Chapter 8). Centre for Strategic and International Studies.</li>
         <li><b>Haini, H.</b> (2026). Formal credit use, perceived business-environment obstacles and innovation among women-led SMEs in Malaysia. Book chapter. Under revision (second round).</li>
       </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.books{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px}
+.feat-book{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:28px;align-items:start;margin-bottom:12px}
+.feat-book h3{font-size:22px;margin:0 0 6px}
+.feat-book .bdesc{font-size:16px;max-width:52ch}
+.feat-book img{display:block;width:100%;height:auto;aspect-ratio:440/704;object-fit:cover;border:1px solid var(--rule);border-radius:2px;box-shadow:0 12px 26px -16px rgba(8,30,55,.5);transition:transform .2s ease}
+.feat-book .cov:hover img{transform:translateY(-4px)}
+.feat-book h3 a{color:var(--ink);text-decoration:none}
+.feat-book h3 a:hover{color:var(--link);text-decoration:underline}
+.books .cov{display:block}
+.books img{display:block;width:100%;height:auto;aspect-ratio:440/704;object-fit:cover;border:1px solid var(--rule);border-radius:2px;box-shadow:0 12px 26px -16px rgba(8,30,55,.5);transition:transform .2s ease}
+.books .cov:hover img{transform:translateY(-4px)}
+.books h3{font-size:18px;line-height:1.25;margin:16px 0 4px}
+.books h3 a{color:var(--ink);text-decoration:none}
+.books h3 a:hover{color:var(--link);text-decoration:underline}
+.bsub{margin:0 0 8px;color:var(--muted);font-size:14px;line-height:1.4;font-style:italic}
+.bdesc{margin:0 0 8px;font-size:15px;line-height:1.5}
+.bmeta{margin:0;font-size:14px;color:var(--muted)}
+.lead{margin:0 0 28px;max-width:62ch}
+@media(max-width:640px){.books{grid-template-columns:1fr;gap:24px}.books li{display:grid;grid-template-columns:96px minmax(0,1fr);column-gap:16px;align-items:start}.books .cov{grid-row:span 4}.books h3{margin-top:0;font-size:17px}.books .bdesc{display:none}}
+@media(max-width:480px){.feat-book{grid-template-columns:minmax(0,130px) minmax(0,1fr);gap:16px}.feat-book h3{font-size:19px}.feat-book .bdesc{font-size:15px}}
+</style>
+<section class="band" id="books">
+  <div class="wrap split">
+    <h2>Books</h2>
+    <div>
+      <p class="lead">Books for general readers, from the evidence on climate policy to an illustrated series on everyday economics told with my two cats, Coco and Ollie.</p>
+      <div class="feat-book">
+          <a class="cov" href="https://www.amazon.com/s?k=When+Climate+Policy+Works+Hazwan+Haini"><img src="book-climate-policy.jpg" alt="Cover of When Climate Policy Works" width="440" height="704" loading="lazy"></a>
+          <div>
+          <h3><a href="https://www.amazon.com/s?k=When+Climate+Policy+Works+Hazwan+Haini">When Climate Policy Works</a></h3>
+          <p class="bsub">Evidence on Carbon Prices, Fuel Subsidies and Reforms That Last</p>
+          <p class="bdesc">What the evidence says about which climate policies cut emissions, and why some reforms last while others are reversed within weeks.</p>
+          <p class="bmeta">Kindle and paperback, coming soon</p>
+          </div>
+        </div>
+      <h3 class="sub">Everyday Economics, Explained by My Cats</h3>
+      <p class="lead" style="margin-bottom:24px">An illustrated series that explains economic ideas through daily life with Coco and Ollie.</p>
+      <ul class="books">
+        <li>
+          <a class="cov" href="https://www.amazon.com/s?k=Ten+Principles+of+Everyday+Economics+Hazwan+Haini"><img src="book-ten-principles.jpg" alt="Cover of Ten Principles of Everyday Economics" width="440" height="704" loading="lazy"></a>
+          <h3><a href="https://www.amazon.com/s?k=Ten+Principles+of+Everyday+Economics+Hazwan+Haini">Ten Principles of Everyday Economics</a></h3>
+          <p class="bsub">Explained by Coco and Ollie</p>
+          <p class="bdesc">Ten connected principles of everyday microeconomics, told through household life with two cats.</p>
+          <p class="bmeta">Kindle and paperback, 2026</p>
+        </li>
+        <li>
+          <a class="cov" href="https://www.amazon.com/s?k=Everyday+Statistics%2C+Explained+by+My+Cats+Hazwan+Haini"><img src="book-everyday-statistics.jpg" alt="Cover of Everyday Statistics, Explained by My Cats" width="440" height="704" loading="lazy"></a>
+          <h3><a href="https://www.amazon.com/s?k=Everyday+Statistics%2C+Explained+by+My+Cats+Hazwan+Haini">Everyday Statistics, Explained by My Cats</a></h3>
+          <p class="bsub">How to Read the Numbers Behind Headlines and Reviews</p>
+          <p class="bdesc">Ten illustrated chapters on making sense of the numbers in news stories, surveys and online reviews.</p>
+          <p class="bmeta">Kindle and paperback, 2026</p>
+        </li>
+        <li>
+          <a class="cov" href="https://www.amazon.com/s?k=Everyday+Money%2C+Explained+by+My+Cats+Hazwan+Haini"><img src="book-everyday-money.jpg" alt="Cover of Everyday Money, Explained by My Cats" width="440" height="704" loading="lazy"></a>
+          <h3><a href="https://www.amazon.com/s?k=Everyday+Money%2C+Explained+by+My+Cats+Hazwan+Haini">Everyday Money, Explained by My Cats</a></h3>
+          <p class="bsub">A Simple Budget for Life Between Paychecks</p>
+          <p class="bdesc">A simple, practical way to plan a budget and make your money last from one payday to the next.</p>
+          <p class="bmeta">Kindle and paperback, 2026</p>
+        </li>
+      </ul>
+      <p class="note" style="margin-top:28px">All titles are available on <a href="https://www.amazon.com/s?k=Hazwan+Haini&amp;i=stripbooks">Amazon</a> in Kindle and paperback editions.</p>
     </div>
   </div>
 </section>
